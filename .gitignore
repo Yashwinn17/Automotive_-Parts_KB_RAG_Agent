@@ -1,0 +1,10 @@
+.env
+data/parts_catalog.csv
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
